@@ -35,6 +35,7 @@ Details zum vollständigen Publish-Workflow (Container erstellen → Status poll
 
 | Datum | Thema | Pfad | Post-ID |
 |-------|-------|------|---------|
+| 2026-12-22 | Weihnachtsgruß, Praxis geschlossen bis 03.01.2027 | `instagram/2026-12/2026-12-22_weihnachten.png` | `18143355112634835` |
 | 2026-11-21 | OSD Conference Berlin, Osteopathy — What works? | `instagram/2026-11/2026-11-21_osd-conference.png` | `18352866280271759` |
 | 2026-11-04 | Expertenseminar Hormone, akana Hormonakademie (Maria Angermann) | `instagram/2026-11/2026-11-04_akana-hormone.png` | `17976987051175331` |
 | 2026-10-09 | Praxisurlaub 12.–16.10.2026 | `instagram/2026-10/2026-10-09_praxisurlaub.png` | `18209200564365704` |
